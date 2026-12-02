@@ -158,7 +158,7 @@ python scripts/kill_test.py --reps 3
 Based on `git shortlog -sn` and `git log --follow` on the files each person's commits touch, confirmed against `docs/architecture.md`'s own ownership table:
 
 - **Junze (Junny05)** — Redis delivery layer (`app/redis_room_manager.py`, `app/practice/redis_ranked_queue.py`), ranked backend (`app/practice/ranked_routes.py`), observability (`app/observability.py`), load-test tooling (`scripts/`), core room manager and HTTP composition (`app/room_manager.py`, `app/main.py`).
-- **Tyler** — practice product and content (`app/practice/routes.py`, `app/practice/catalog.py`, `app/practice/exercises.py`, `app/practice/auth.py`), Pyodide sandbox (`static/practice/runner.html`, `harness.py`, `runtime-loader.js`), frontend (`static/index.html`, `static/practice/app.js`, `styles.css`).
+- **Tyler (tylerkngyn)** — practice product and content (`app/practice/routes.py`, `app/practice/catalog.py`, `app/practice/exercises.py`, `app/practice/auth.py`), Pyodide sandbox (`static/practice/runner.html`, `harness.py`, `runtime-loader.js`), frontend (`static/index.html`, `static/practice/app.js`, `styles.css`).
 
 ---
 
